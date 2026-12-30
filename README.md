@@ -29,3 +29,11 @@ All contributions are welcome:
 ## Limitations
 - Works locally
 - GitHub auto-push requires authentication
+
+## Guide des interfaces
+
+Les commandes à gauche encadrent la scène centrale. Le panneau de droite regroupe les réglages de rendu.
+
+![Composer une scène](docs/screenshots/accueil/composer-une-scene-0eb547.png)
+
+[Consulter le guide · 3 vues](docs/guide-interfaces.md)
